@@ -1,0 +1,11 @@
+prefix=/Users/harshvarshney/Desktop/Data Science/code/venv
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+toolexeclibdir=${libdir}
+includedir=/Users/harshvarshney/Desktop/Data Science/code/venv/include
+
+Name: libffi
+Description: Library supporting Foreign Function Interfaces
+Version: 3.4.4
+Libs: -L${toolexeclibdir} -lffi
+Cflags: -I${includedir}
